@@ -27,8 +27,8 @@
 
 **Be able to search for a stop**
 
-* use search bar to find a stop to find info on
-* temporarily using a data in header link that shows a list of all the data until the search bar works
+* use search bar to find a stop to find info on that stop
+* temporarily using a data link in header that will link to a list of all the data (stops) until the search bar works
 
 **Be able to sign up on site so user can login**
 
